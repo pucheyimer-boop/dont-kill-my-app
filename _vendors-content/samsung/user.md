@@ -1,4 +1,4 @@
----
+adb shell /data/app/~~lN1cc2hIC-odof7FV_MfnA==/moe.shizuku.privileged.api-hbS6bJtl4DsjfIYks81zSw==/lib/arm64/libshizuku.so---
 manufacturer: samsung
 
 ---
